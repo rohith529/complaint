@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Vercel
+.vercel/
+
+# Logs & test scripts
+*.log
+testPipeline.js
+test40Dataset.js
+testDeptDataset.js
+testApiStats.js
+debugDataset.js
+
+# OS files
+.DS_Store
+Thumbs.db
